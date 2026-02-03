@@ -23,11 +23,12 @@ for row in reader:
     
 #print (highs)
 
-#plot the high temperatures
+#plot the high and lowtemperatures
 plt.style.use('seaborn-v0_8')
 fig, ax = plt.subplots()
-ax.plot(dates, highs, color='red')
-ax.plot(dates, lows, color='blue')
+ax.plot(dates, highs, color='red', alpha=0.5)
+ax.plot(dates, lows, color='blue', alpha=0.5)
+ax.fill_between(dates, highs, lows, facecolor='blue', alpha=0.1)
 
 # Format plot
 ax.set_title ('Daily High and Low Temperatures = Sitka, AK - 2021', fontsize=24)

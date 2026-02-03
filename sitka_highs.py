@@ -6,7 +6,7 @@ from datetime import datetime
 first_date = datetime.strptime("2021-07-01", "%Y-%m-%d")
 print (first_date)
 
-path = Path('weather_data/sitka_weather_07-2021_simple.csv')
+path = Path('weather_data/sitka_weather_2021_simple.csv')
 lines = path.read_text().splitlines()
 
 reader = csv.reader(lines)
